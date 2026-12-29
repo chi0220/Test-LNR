@@ -271,4 +271,3 @@ HjwzwPlugin.prototype.parseChapter = function (chapterPath) {
 };
 
 exports.default = new HjwzwPlugin();
-```
